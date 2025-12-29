@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<!-- saved from url=(0132)blob:https://3nod7jz2w8b4202ngcj5398zohnxsskwe7ucc84a939l0wbr0e-h842232647.scf.usercontent.goog/d1fe343b-088c-477c-b1f3-2236d07ef3ed -->
+<html lang="th"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImQ4ZWQ3YTU3YzkyMTgwYzk0YjI2MzE3ZjMzYjY5MWE4MWRlNzYzNTEiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMjU0OTc0OTQ3MjM3Nzk1NTcwNiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJiMzc1NDAzYTIxYzctSW50ZXJhY3RpdmVfU3RhbmRhcmRfU3BlY3NfRGlzdHJpYnV0aW9uX1RoYWkuaHRtbC05NjMifSwiZXhwIjoxNzY1ODczNTI1LCJpYXQiOjE3NjU4Njk5MjUsImFsZyI6IlJTMjU2In0.WaXiZpUficlhZW4L3wyiDmpnV-ygL-iry1jZGko07APY-dfla4zus4mf3dYkD-z_Zj5DGfYTb62oNZcSqtMwyw2oqUIA3a20PQ4RmG_BHIXDr--1NeBRtu2z9H53-vsKodiECaFnjl_AcmBqXTurocazcmMdtobwN590nFrxXn7SU4Zekw6HomtRBUnrJMlNWkYcGEWnUfjR9MsfWNSA2coWrV3y6n7Inr99K0IcA9K5jwDZ1eQ9jQW9HFz3giZP9RyQ9Sl-cokpB3GR5IMpCtQ7I7sLEWlFztFdLemDlcbNjY1hGoqL57YLK4Et9Hzr23UE9EcfF0igZpaq4M-emw","b375403a21c7-Interactive_Standard_Specs_Distribution_Thai.html-963")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คู่มือการเผยแพร่ข้อกำหนดมาตรฐาน (Standard Specifications)</title>
+    <script src="https://cdn.tailwindcss.com/"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: #f3f4f6; /* Warm neutral background */
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .step-card {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .step-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .active-step {
+            border-left: 4px solid #3b82f6;
+            background-color: #eff6ff;
+        }
+    </style>
+    <!-- Chosen Palette: BASSnet Blue & Warm Neutral - Minimalistic and professional software guide theme -->
+    <!-- Application Structure Plan: The app is designed as an interactive workflow guide. 1. 'Overview Dashboard' introduces the core concept. 2. 'Interactive Process Flow' breaks down the 4 steps linearly. 3. 'Simulation Lab' allows the user to practice the exact steps (Select Spec -> Select Vessel -> Save) with real-time feedback and a chart visualizing the distribution coverage. 4. 'Knowledge Base' covers FAQs and related topics. This structure was chosen to transform static instructions into a 'learn-by-doing' experience. -->
+    <!-- Visualization & Content Choices: 
+         1. Process Flow (HTML/CSS): Steps are presented as interactive cards to guide the user logically.
+         2. Simulation Lab (HTML/JS + Chart.js): Recreates the software UI (Tables) to allow practice. A Pie Chart (Chart.js) is added to visualize the 'Distribution Coverage' (Selected vs Unselected Vessels), adding a 'Goal: Inform' & 'Goal: Organize' layer not present in the PDF but useful for understanding the impact of actions.
+         3. FAQs (Accordion): Organizes text-heavy info neatly.
+         NO SVG graphics used. NO Mermaid JS used. -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width: 640px){.container{max-width:640px}}@media (min-width: 768px){.container{max-width:768px}}@media (min-width: 1024px){.container{max-width:1024px}}@media (min-width: 1280px){.container{max-width:1280px}}@media (min-width: 1536px){.container{max-width:1536px}}.sticky{position:sticky}.top-0{top:0px}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mr-3{margin-right:0.75rem}.mt-1{margin-top:0.25rem}.mt-12{margin-top:3rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-48{height:12rem}.h-4{height:1rem}.w-10{width:2.5rem}.w-full{width:100%}.w-4{width:1rem}.flex-grow{flex-grow:1}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0{gap:0px}.gap-2{gap:0.5rem}.gap-4{gap:1rem}.gap-8{gap:2rem}.space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-6 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1.5rem * var(--tw-space-x-reverse));margin-left:calc(1.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-12 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(3rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(3rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.rounded{border-radius:0.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-l{border-left-width:1px}.border-l-4{border-left-width:4px}.border-t-4{border-top-width:4px}.border-amber-400{--tw-border-opacity:1;border-color:rgb(251 191 36 / var(--tw-border-opacity, 1))}.border-blue-500{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.border-blue-600{--tw-border-opacity:1;border-color:rgb(37 99 235 / var(--tw-border-opacity, 1))}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-gray-800{--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}.bg-green-600{--tw-bg-opacity:1;background-color:rgb(22 163 74 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-green-100{--tw-bg-opacity:1;background-color:rgb(220 252 231 / var(--tw-bg-opacity, 1))}.p-2{padding:0.5rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-8{padding-top:2rem;padding-bottom:2rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.pl-4{padding-left:1rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-blue-200{--tw-text-opacity:1;color:rgb(191 219 254 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-blue-800{--tw-text-opacity:1;color:rgb(30 64 175 / var(--tw-text-opacity, 1))}.text-blue-900{--tw-text-opacity:1;color:rgb(30 58 138 / var(--tw-text-opacity, 1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-green-800{--tw-text-opacity:1;color:rgb(22 101 52 / var(--tw-text-opacity, 1))}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-green-700:hover{--tw-bg-opacity:1;background-color:rgb(21 128 61 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-50:hover{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-50:hover{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.hover\:text-blue-600:hover{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-blue-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(59 130 246 / var(--tw-ring-opacity, 1))}@media (min-width: 768px){.md\:flex{display:flex}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:col-span-2{grid-column:span 2 / span 2}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}</style></head>
+<body class="text-gray-700">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-2xl font-bold text-blue-600">BASSnet Guide</span>
+                <span class="text-gray-400">|</span>
+                <h1 class="text-lg font-medium text-gray-800">การเผยแพร่ข้อกำหนดมาตรฐาน</h1>
+            </div>
+            <div class="hidden md:flex space-x-6 text-sm font-medium">
+                <button onclick="scrollToSection(&#39;overview&#39;)" class="hover:text-blue-600 transition">ภาพรวม</button>
+                <button onclick="scrollToSection(&#39;process&#39;)" class="hover:text-blue-600 transition">ขั้นตอนการทำงาน</button>
+                <button onclick="scrollToSection(&#39;simulation&#39;)" class="hover:text-blue-600 transition">ทดลองใช้งาน</button>
+                <button onclick="scrollToSection(&#39;help&#39;)" class="hover:text-blue-600 transition">ความช่วยเหลือ</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8 space-y-12">
+
+        <!-- Section 1: Introduction -->
+        <section id="overview" class="bg-white rounded-xl shadow-sm p-8 border-t-4 border-blue-500">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">ยินดีต้อนรับสู่คู่มือแบบโต้ตอบ</h2>
+            <p class="text-lg leading-relaxed mb-6">
+                หน้านี้ออกแบบมาเพื่อช่วยให้คุณเข้าใจกระบวนการ <strong>"การเผยแพร่ข้อกำหนดมาตรฐาน (Distributing Standard Specifications)"</strong> ไปยังเรือ 
+                ในฐานะผู้ใช้สำนักงาน (Office User) คุณจะได้เรียนรู้วิธีการส่งชุดข้อกำหนดที่สร้างเสร็จแล้วไปยังกองเรือเพื่อใช้งานจริง รวมถึงข้อควรระวังสำคัญเกี่ยวกับการอัปเดตข้อมูล
+            </p>
+            
+            <div class="bg-blue-50 border-l-4 border-blue-600 p-4 rounded">
+                <h3 class="font-bold text-blue-800 mb-2">⚠️ หมายเหตุสำคัญ</h3>
+                <p class="text-sm text-blue-900">
+                    หากมีการเปลี่ยนแปลงข้อกำหนดมาตรฐานและเผยแพร่ไปยังเรือ การเปลี่ยนแปลงนี้จะแสดงเฉพาะในข้อกำหนดมาตรฐานที่ <strong>พร้อมใช้งานสำหรับเรือเท่านั้น</strong> 
+                    และจะไม่ส่งผลกระทบต่อข้อกำหนดโครงการ (Project Specification) ที่เรือกำลังใช้งานอยู่แล้วในปัจจุบัน
+                </p>
+            </div>
+        </section>
+
+        <!-- Section 2: Interactive Process Flow -->
+        <section id="process">
+            <div class="mb-6">
+                <h2 class="text-2xl font-bold text-gray-800">ขั้นตอนการดำเนินงาน</h2>
+                <p class="text-gray-600 mt-2">คลิกที่แต่ละขั้นตอนเพื่อดูรายละเอียดของกระบวนการเผยแพร่ข้อมูลในระบบ Projects module</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <!-- Step 1 -->
+                <div class="step-card bg-white p-6 rounded-lg shadow border border-gray-100 active-step" onclick="showStepDetail(1)" id="step-btn-1">
+                    <div class="text-3xl font-bold text-blue-200 mb-2">01</div>
+                    <h3 class="font-bold text-lg mb-2">เข้าสู่เมนู</h3>
+                    <p class="text-sm text-gray-500">Projects &gt; Standard Specification</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="step-card bg-white p-6 rounded-lg shadow border border-gray-100" onclick="showStepDetail(2)" id="step-btn-2">
+                    <div class="text-3xl font-bold text-blue-200 mb-2">02</div>
+                    <h3 class="font-bold text-lg mb-2">เลือกข้อกำหนด</h3>
+                    <p class="text-sm text-gray-500">เลือก Standard Spec ที่ต้องการ</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="step-card bg-white p-6 rounded-lg shadow border border-gray-100" onclick="showStepDetail(3)" id="step-btn-3">
+                    <div class="text-3xl font-bold text-blue-200 mb-2">03</div>
+                    <h3 class="font-bold text-lg mb-2">เลือกเรือ</h3>
+                    <p class="text-sm text-gray-500">ติ๊กเลือกเรือที่ต้องการเผยแพร่</p>
+                </div>
+                <!-- Step 4 -->
+                <div class="step-card bg-white p-6 rounded-lg shadow border border-gray-100" onclick="showStepDetail(4)" id="step-btn-4">
+                    <div class="text-3xl font-bold text-blue-200 mb-2">04</div>
+                    <h3 class="font-bold text-lg mb-2">บันทึก</h3>
+                    <p class="text-sm text-gray-500">กด Save เพื่อเริ่มการ Replication</p>
+                </div>
+            </div>
+
+            <!-- Dynamic Step Content -->
+            <div id="step-content" class="mt-6 bg-white p-6 rounded-lg shadow-inner bg-gray-50 border border-gray-200 block">
+                <h3 id="step-title" class="text-xl font-bold text-blue-700 mb-3">1. เข้าสู่เมนู Standard Specification</h3>
+                <p id="step-desc" class="text-gray-700">ภายใต้โมดูล <strong>Projects</strong> คลิกที่ <strong>Standard Specification</strong> หน้าจอจะแสดงรายการข้อกำหนดมาตรฐานทั้งหมดที่มีในระบบ</p>
+            </div>
+        </section>
+
+        <!-- Section 3: Simulation Lab -->
+        <section id="simulation" class="bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="p-8 border-b border-gray-100">
+                <h2 class="text-2xl font-bold text-gray-800">จำลองการใช้งาน (Simulation Lab)</h2>
+                <p class="text-gray-600 mt-2">
+                    ลองใช้งานอินเทอร์เฟซจำลองด้านล่างเพื่อทำความเข้าใจวิธีการเลือก Specification และแจกจ่ายไปยังเรือต่างๆ 
+                    ระบบจะแสดงผลลัพธ์การกระจายข้อมูลผ่านกราฟทางด้านขวา
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-0">
+                
+                <!-- Simulator UI (Left Column) -->
+                <div class="lg:col-span-2 p-6 bg-gray-50 space-y-6">
+                    
+                    <!-- 1. Select Spec Table -->
+                    <div class="bg-white p-4 rounded shadow-sm border border-gray-200">
+                        <h4 class="font-bold text-sm text-gray-500 uppercase mb-3">1. เลือก Standard Specification</h4>
+                        <div class="overflow-x-auto h-48 border rounded">
+                            <table class="w-full text-sm text-left">
+                                <thead class="bg-gray-100 sticky top-0">
+                                    <tr>
+                                        <th class="p-2 border-b">Code</th>
+                                        <th class="p-2 border-b">Name</th>
+                                        <th class="p-2 border-b">Type</th>
+                                        <th class="p-2 border-b">Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="spec-table-body"><tr class="cursor-pointer hover:bg-blue-50 transition ">
+                    <td class="p-2 border-b font-mono text-xs">DD CT</td>
+                    <td class="p-2 border-b">Dry-docking for chemical tanker</td>
+                    <td class="p-2 border-b text-xs">DRY-DOCK</td>
+                    <td class="p-2 border-b text-xs"><span class="px-2 py-1 rounded-full bg-green-100 text-green-800">Specs Approved</span></td>
+                </tr><tr class="cursor-pointer hover:bg-blue-50 transition ">
+                    <td class="p-2 border-b font-mono text-xs">DD INT</td>
+                    <td class="p-2 border-b">DRY DOCKING INTERMEDIATE</td>
+                    <td class="p-2 border-b text-xs">DRY-DOCK</td>
+                    <td class="p-2 border-b text-xs"><span class="px-2 py-1 rounded-full bg-green-100 text-green-800">Specs Approved</span></td>
+                </tr><tr class="cursor-pointer hover:bg-blue-50 transition ">
+                    <td class="p-2 border-b font-mono text-xs">INCINE</td>
+                    <td class="p-2 border-b">Installation of New Incinerator</td>
+                    <td class="p-2 border-b text-xs">RECOMOD</td>
+                    <td class="p-2 border-b text-xs"><span class="px-2 py-1 rounded-full bg-green-100 text-green-800">Specs Approved</span></td>
+                </tr><tr class="cursor-pointer hover:bg-blue-50 transition ">
+                    <td class="p-2 border-b font-mono text-xs">KP Project 1</td>
+                    <td class="p-2 border-b">Owner Project</td>
+                    <td class="p-2 border-b text-xs">RECOMOD</td>
+                    <td class="p-2 border-b text-xs"><span class="px-2 py-1 rounded-full bg-gray-100 text-gray-800">Draft</span></td>
+                </tr><tr class="cursor-pointer hover:bg-blue-50 transition ">
+                    <td class="p-2 border-b font-mono text-xs">PROJ 1</td>
+                    <td class="p-2 border-b">Proj</td>
+                    <td class="p-2 border-b text-xs">DRY-DOCK</td>
+                    <td class="p-2 border-b text-xs"><span class="px-2 py-1 rounded-full bg-gray-100 text-gray-800">Draft</span></td>
+                </tr><tr class="cursor-pointer hover:bg-blue-50 transition ">
+                    <td class="p-2 border-b font-mono text-xs">SURVEY001</td>
+                    <td class="p-2 border-b">Special Survey</td>
+                    <td class="p-2 border-b text-xs">SPECSURVEY</td>
+                    <td class="p-2 border-b text-xs"><span class="px-2 py-1 rounded-full bg-green-100 text-green-800">Specs Approved</span></td>
+                </tr></tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- 2. Select Vessel Table -->
+                    <div class="bg-white p-4 rounded shadow-sm border border-gray-200">
+                        <h4 class="font-bold text-sm text-gray-500 uppercase mb-3">2. เลือกเรือที่ต้องการเผยแพร่ (Distribute to)</h4>
+                        <div class="overflow-x-auto h-48 border rounded">
+                            <table class="w-full text-sm text-left">
+                                <thead class="bg-gray-100 sticky top-0">
+                                    <tr>
+                                        <th class="p-2 border-b w-10 text-center">✔</th>
+                                        <th class="p-2 border-b">Vessel Code</th>
+                                        <th class="p-2 border-b">Vessel Name</th>
+                                        <th class="p-2 border-b">Type Group</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="vessel-table-body"><tr class="hover:bg-gray-50">
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" onchange="toggleVessel(0)" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500">
+                    </td>
+                    <td class="p-2 border-b font-mono text-xs">ACST</td>
+                    <td class="p-2 border-b">Achilles Star</td>
+                    <td class="p-2 border-b text-xs text-gray-500">CONTAINERS</td>
+                </tr><tr class="hover:bg-gray-50">
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" onchange="toggleVessel(1)" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500">
+                    </td>
+                    <td class="p-2 border-b font-mono text-xs">ACSU</td>
+                    <td class="p-2 border-b">Achilles Sun</td>
+                    <td class="p-2 border-b text-xs text-gray-500">CONTAINERS</td>
+                </tr><tr class="hover:bg-gray-50">
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" onchange="toggleVessel(2)" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500">
+                    </td>
+                    <td class="p-2 border-b font-mono text-xs">AFFI</td>
+                    <td class="p-2 border-b">MT Asian Feeder</td>
+                    <td class="p-2 border-b text-xs text-gray-500">TANKERS</td>
+                </tr><tr class="hover:bg-gray-50">
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" onchange="toggleVessel(3)" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500">
+                    </td>
+                    <td class="p-2 border-b font-mono text-xs">APCI</td>
+                    <td class="p-2 border-b">Star Century I</td>
+                    <td class="p-2 border-b text-xs text-gray-500">TANKERS</td>
+                </tr><tr class="hover:bg-gray-50">
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" onchange="toggleVessel(4)" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500">
+                    </td>
+                    <td class="p-2 border-b font-mono text-xs">ATAB</td>
+                    <td class="p-2 border-b">Atlantic Ability</td>
+                    <td class="p-2 border-b text-xs text-gray-500">BULK CARRIERS</td>
+                </tr><tr class="hover:bg-gray-50">
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" onchange="toggleVessel(5)" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500">
+                    </td>
+                    <td class="p-2 border-b font-mono text-xs">BAFP</td>
+                    <td class="p-2 border-b">BASS FPSO</td>
+                    <td class="p-2 border-b text-xs text-gray-500">FPSO</td>
+                </tr><tr class="hover:bg-gray-50">
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" onchange="toggleVessel(6)" class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500">
+                    </td>
+                    <td class="p-2 border-b font-mono text-xs">NB1234</td>
+                    <td class="p-2 border-b">New Building Hull No 1234</td>
+                    <td class="p-2 border-b text-xs text-gray-500">TANKERS</td>
+                </tr></tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Action Bar -->
+                    <div class="flex justify-between items-center pt-4">
+                        <div class="text-sm text-gray-600">
+                            เลือก: <span id="selected-spec-display" class="font-bold text-blue-600">-</span>
+                            | เรือ: <span id="selected-vessel-count" class="font-bold text-blue-600">0</span> ลำ
+                        </div>
+                        <button onclick="simulateSave()" class="bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-6 rounded shadow transition flex items-center gap-2">
+                            <span>💾 Save &amp; Distribute</span>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Analysis & Feedback (Right Column) -->
+                <div class="p-6 bg-white border-l border-gray-100 flex flex-col">
+                    <h4 class="font-bold text-lg text-gray-800 mb-4">สรุปการกระจายข้อมูล</h4>
+                    
+                    <div class="flex-grow flex flex-col justify-center items-center">
+                        <div class="chart-container">
+                            <canvas id="distributionChart" width="361" height="280" style="display: block; box-sizing: border-box; height: 350px; width: 452.1px;"></canvas>
+                        </div>
+                        <p class="text-xs text-gray-400 mt-4 text-center">กราฟแสดงสัดส่วนกองเรือที่จะได้รับข้อมูลหลังการ Replication</p>
+                    </div>
+
+                    <div id="feedback-message" class="mt-6 p-4 rounded bg-gray-50 border border-gray-200 text-sm hidden">
+                        <!-- JS Feedback -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Help & Related Topics -->
+        <section id="help" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <!-- What would you like to do? -->
+            <div class="bg-white p-8 rounded-xl shadow-sm">
+                <h2 class="text-xl font-bold text-gray-800 mb-6 flex items-center">
+                    <span class="bg-blue-100 text-blue-600 p-2 rounded-full mr-3 text-sm">❓</span>
+                    คุณต้องการทำอะไรบ้าง?
+                </h2>
+                <div class="space-y-2">
+                    <input type="text" id="help-search" placeholder="🔍 ค้นหาหัวข้อช่วยเหลือ..." class="w-full p-2 border rounded mb-4 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none" onkeyup="filterHelp()">
+                    <ul id="help-list" class="space-y-2 text-sm text-blue-600"><li class="hover:underline cursor-pointer flex items-center gap-2"><span class="text-gray-400">•</span> Create a new Standard Specification</li><li class="hover:underline cursor-pointer flex items-center gap-2"><span class="text-gray-400">•</span> Add Sections &amp; Jobs to a Standard Specification</li><li class="hover:underline cursor-pointer flex items-center gap-2"><span class="text-gray-400">•</span> Create a new Standard Template</li><li class="hover:underline cursor-pointer flex items-center gap-2"><span class="text-gray-400">•</span> Create a new Specification</li><li class="hover:underline cursor-pointer flex items-center gap-2"><span class="text-gray-400">•</span> Search for a Project Specification</li><li class="hover:underline cursor-pointer flex items-center gap-2"><span class="text-gray-400">•</span> Update a Project Specification</li><li class="hover:underline cursor-pointer flex items-center gap-2"><span class="text-gray-400">•</span> Specify Settings for Quotations</li><li class="hover:underline cursor-pointer flex items-center gap-2"><span class="text-gray-400">•</span> Create a Yard Quotation</li><li class="hover:underline cursor-pointer flex items-center gap-2"><span class="text-gray-400">•</span> Send a request for Quotation</li><li class="hover:underline cursor-pointer flex items-center gap-2"><span class="text-gray-400">•</span> Upload a received Quotation</li><li class="hover:underline cursor-pointer flex items-center gap-2"><span class="text-gray-400">•</span> Compare Quotes and Award Tenders/Contract</li><li class="hover:underline cursor-pointer flex items-center gap-2"><span class="text-gray-400">•</span> Use the Progress Overview</li></ul>
+                </div>
+            </div>
+
+            <!-- Key Concepts -->
+            <div class="bg-white p-8 rounded-xl shadow-sm">
+                <h2 class="text-xl font-bold text-gray-800 mb-6 flex items-center">
+                    <span class="bg-amber-100 text-amber-600 p-2 rounded-full mr-3 text-sm">💡</span>
+                    คำศัพท์และแนวคิดสำคัญ
+                </h2>
+                <div class="space-y-4">
+                    <div class="border-l-4 border-amber-400 pl-4">
+                        <h3 class="font-bold text-gray-800">Replication Exercise</h3>
+                        <p class="text-sm text-gray-600 mt-1">กระบวนการซิงโครไนซ์ข้อมูลระหว่างสำนักงานและเรือ ข้อมูลจะถูกส่งไปยังเรือในการ Replication ครั้งถัดไปหลังจากกด Save</p>
+                    </div>
+                    <div class="border-l-4 border-amber-400 pl-4">
+                        <h3 class="font-bold text-gray-800">Project vs Standard Spec</h3>
+                        <p class="text-sm text-gray-600 mt-1">Project Specification คือสิ่งที่เรือกำลังใช้งานจริง ส่วน Standard Specification คือต้นแบบที่สำนักงานสร้างขึ้น การแก้ไข Standard Spec ไม่กระทบงานที่กำลังดำเนินอยู่ของเรือทันที</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-300 py-8 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-sm">Based on BASSnet Help Documentation</p>
+            <p class="text-xs mt-2 text-gray-500">Interactive Guide Generated for Educational Purposes</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // --- Data Definitions ---
+        const specsData = [
+            { code: "DD CT", name: "Dry-docking for chemical tanker", type: "DRY-DOCK", status: "Specs Approved" },
+            { code: "DD INT", name: "DRY DOCKING INTERMEDIATE", type: "DRY-DOCK", status: "Specs Approved" },
+            { code: "INCINE", name: "Installation of New Incinerator", type: "RECOMOD", status: "Specs Approved" },
+            { code: "KP Project 1", name: "Owner Project", type: "RECOMOD", status: "Draft" },
+            { code: "PROJ 1", name: "Proj", type: "DRY-DOCK", status: "Draft" },
+            { code: "SURVEY001", name: "Special Survey", type: "SPECSURVEY", status: "Specs Approved" }
+        ];
+
+        const vesselsData = [
+            { code: "ACST", name: "Achilles Star", group: "CONTAINERS", selected: false },
+            { code: "ACSU", name: "Achilles Sun", group: "CONTAINERS", selected: false },
+            { code: "AFFI", name: "MT Asian Feeder", group: "TANKERS", selected: false },
+            { code: "APCI", name: "Star Century I", group: "TANKERS", selected: false },
+            { code: "ATAB", name: "Atlantic Ability", group: "BULK CARRIERS", selected: false },
+            { code: "BAFP", name: "BASS FPSO", group: "FPSO", selected: false },
+            { code: "NB1234", name: "New Building Hull No 1234", group: "TANKERS", selected: false }
+        ];
+
+        const helpTopics = [
+            "Create a new Standard Specification",
+            "Add Sections & Jobs to a Standard Specification",
+            "Create a new Standard Template",
+            "Create a new Specification",
+            "Search for a Project Specification",
+            "Update a Project Specification",
+            "Specify Settings for Quotations",
+            "Create a Yard Quotation",
+            "Send a request for Quotation",
+            "Upload a received Quotation",
+            "Compare Quotes and Award Tenders/Contract",
+            "Use the Progress Overview"
+        ];
+
+        // --- State ---
+        let selectedSpecIndex = null;
+        let chartInstance = null;
+
+        // --- Initialization ---
+        document.addEventListener('DOMContentLoaded', () => {
+            renderSpecs();
+            renderVessels();
+            renderHelp();
+            initChart();
+            showStepDetail(1); // Default step
+        });
+
+        // --- Render Functions ---
+
+        function renderSpecs() {
+            const tbody = document.getElementById('spec-table-body');
+            tbody.innerHTML = '';
+            specsData.forEach((spec, index) => {
+                const tr = document.createElement('tr');
+                tr.className = `cursor-pointer hover:bg-blue-50 transition ${selectedSpecIndex === index ? 'bg-blue-100 border-l-4 border-blue-500' : ''}`;
+                tr.onclick = () => selectSpec(index);
+                tr.innerHTML = `
+                    <td class="p-2 border-b font-mono text-xs">${spec.code}</td>
+                    <td class="p-2 border-b">${spec.name}</td>
+                    <td class="p-2 border-b text-xs">${spec.type}</td>
+                    <td class="p-2 border-b text-xs"><span class="px-2 py-1 rounded-full ${spec.status.includes('Approved') ? 'bg-green-100 text-green-800' : 'bg-gray-100 text-gray-800'}">${spec.status}</span></td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        function renderVessels() {
+            const tbody = document.getElementById('vessel-table-body');
+            tbody.innerHTML = '';
+            vesselsData.forEach((vessel, index) => {
+                const tr = document.createElement('tr');
+                tr.className = "hover:bg-gray-50";
+                tr.innerHTML = `
+                    <td class="p-2 border-b text-center">
+                        <input type="checkbox" onchange="toggleVessel(${index})" ${vessel.selected ? 'checked' : ''} class="w-4 h-4 text-blue-600 rounded focus:ring-blue-500">
+                    </td>
+                    <td class="p-2 border-b font-mono text-xs">${vessel.code}</td>
+                    <td class="p-2 border-b">${vessel.name}</td>
+                    <td class="p-2 border-b text-xs text-gray-500">${vessel.group}</td>
+                `;
+                tbody.appendChild(tr);
+            });
+            updateSummary();
+        }
+
+        function renderHelp() {
+            const list = document.getElementById('help-list');
+            list.innerHTML = '';
+            helpTopics.forEach(topic => {
+                const li = document.createElement('li');
+                li.className = "hover:underline cursor-pointer flex items-center gap-2";
+                li.innerHTML = `<span class="text-gray-400">•</span> ${topic}`;
+                list.appendChild(li);
+            });
+        }
+
+        // --- Interaction Logic ---
+
+        function selectSpec(index) {
+            selectedSpecIndex = index;
+            renderSpecs();
+            const spec = specsData[index];
+            document.getElementById('selected-spec-display').innerText = spec.code;
+            document.getElementById('feedback-message').classList.add('hidden');
+        }
+
+        function toggleVessel(index) {
+            vesselsData[index].selected = !vesselsData[index].selected;
+            updateSummary();
+            updateChartData();
+        }
+
+        function updateSummary() {
+            const count = vesselsData.filter(v => v.selected).length;
+            document.getElementById('selected-vessel-count').innerText = count;
+        }
+
+        function filterHelp() {
+            const query = document.getElementById('help-search').value.toLowerCase();
+            const items = document.querySelectorAll('#help-list li');
+            items.forEach(item => {
+                const text = item.innerText.toLowerCase();
+                item.style.display = text.includes(query) ? 'flex' : 'none';
+            });
+        }
+
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function showStepDetail(step) {
+            // Reset Styles
+            document.querySelectorAll('.step-card').forEach(el => el.classList.remove('active-step'));
+            document.getElementById(`step-btn-${step}`).classList.add('active-step');
+
+            // Content Map
+            const content = {
+                1: { title: "1. เข้าสู่เมนู Standard Specification", desc: "ภายใต้โมดูล <strong>Projects</strong> คลิกที่ <strong>Standard Specification</strong> หน้าจอจะแสดงรายการข้อกำหนดมาตรฐานทั้งหมดที่มีในระบบ" },
+                2: { title: "2. เลือกข้อกำหนดมาตรฐาน", desc: "รายการ Standard Specifications ที่คุณสร้างไว้จะแสดงขึ้น ให้คลิกเลือกรายการที่คุณต้องการจะกระจาย (Distribute) ไปยังเรือ" },
+                3: { title: "3. เลือกเรือเป้าหมาย", desc: "ในตารางด้านขวา (Distribution) ให้ทำเครื่องหมายถูก ☑ ในช่องหน้าชื่อเรือที่คุณต้องการส่งข้อมูลให้" },
+                4: { title: "4. บันทึกและรอการซิงค์", desc: "คลิกปุ่ม <strong>Save</strong> ข้อมูลจะถูกเตรียมไว้ และจะถูกส่งไปยังเรือที่เลือกในระหว่างการ <em>Replication exercise</em> ครั้งถัดไป" }
+            };
+
+            const display = document.getElementById('step-content');
+            display.classList.remove('hidden');
+            display.classList.add('block');
+            document.getElementById('step-title').innerHTML = content[step].title;
+            document.getElementById('step-desc').innerHTML = content[step].desc;
+        }
+
+        function simulateSave() {
+            const spec = selectedSpecIndex !== null ? specsData[selectedSpecIndex].code : null;
+            const vesselCount = vesselsData.filter(v => v.selected).length;
+            const feedback = document.getElementById('feedback-message');
+            
+            feedback.classList.remove('hidden', 'bg-red-50', 'text-red-700', 'border-red-200', 'bg-green-50', 'text-green-700', 'border-green-200');
+
+            if (!spec) {
+                feedback.innerHTML = "❌ <strong>เกิดข้อผิดพลาด:</strong> กรุณาเลือก Standard Specification ก่อน";
+                feedback.classList.add('bg-red-50', 'text-red-700', 'border-red-200');
+            } else if (vesselCount === 0) {
+                feedback.innerHTML = "❌ <strong>เกิดข้อผิดพลาด:</strong> กรุณาเลือกเรืออย่างน้อย 1 ลำ";
+                feedback.classList.add('bg-red-50', 'text-red-700', 'border-red-200');
+            } else {
+                feedback.innerHTML = `✅ <strong>สำเร็จ!</strong> ข้อกำหนด <u>${spec}</u> ถูกบันทึกแล้วและจะถูกส่งไปยังเรือ <u>${vesselCount}</u> ลำ ในการ Replication ครั้งถัดไป`;
+                feedback.classList.add('bg-green-50', 'text-green-700', 'border-green-200');
+            }
+        }
+
+        // --- Chart.js Logic ---
+        function initChart() {
+            const ctx = document.getElementById('distributionChart').getContext('2d');
+            chartInstance = new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Selected (พร้อมส่ง)', 'Unselected (ยังไม่ส่ง)'],
+                    datasets: [{
+                        data: [0, vesselsData.length],
+                        backgroundColor: ['#3b82f6', '#e5e7eb'],
+                        borderWidth: 0
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: {
+                                font: {
+                                    family: "'Sarabun', sans-serif",
+                                    size: 12
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        function updateChartData() {
+            const selected = vesselsData.filter(v => v.selected).length;
+            const unselected = vesselsData.length - selected;
+            chartInstance.data.datasets[0].data = [selected, unselected];
+            chartInstance.update();
+        }
+
+    </script>
+
+</body></html>
